@@ -1,0 +1,940 @@
+Startup finished in 12.536s (firmware) + 12.540s (loader) + 10.129s (kernel) + 6.764s (userspace) = 41.970s 
+graphical.target reached after 6.764s in userspace.
+__________
+4.742s NetworkManager-wait-online.service
+ 326ms NetworkManager.service
+ 262ms dev-nvme0n1p3.device
+ 113ms systemd-udev-trigger.service
+ 109ms apparmor.service
+ 101ms systemd-modules-load.service
+  96ms udisks2.service
+  92ms boot-efi.mount
+  84ms systemd-journal-flush.service
+  83ms systemd-journald.service
+  81ms accounts-daemon.service
+  79ms ModemManager.service
+  71ms systemd-udevd.service
+  70ms polkit.service
+  68ms systemd-binfmt.service
+  65ms systemd-tmpfiles-setup.service
+  61ms plymouth-read-write.service
+  61ms systemd-timesyncd.service
+  61ms power-profiles-daemon.service
+  53ms console-setup.service
+  49ms avahi-daemon.service
+  49ms wtmpdb-update-boot.service
+  47ms cups.service
+  47ms keyboard-setup.service
+  46ms NetworkManager-dispatcher.service
+  45ms modprobe@configfs.service
+  44ms dbus.service
+  44ms modprobe@efi_pstore.service
+  43ms systemd-random-seed.service
+  42ms systemd-tmpfiles-setup-dev.service
+  42ms systemd-logind.service
+  42ms switcheroo-control.service
+  41ms systemd-remount-fs.service
+  37ms networking.service
+  37ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  31ms systemd-user-sessions.service
+  30ms sys-kernel-config.mount
+  30ms systemd-hostnamed.service
+  29ms grub-common.service
+  29ms e2scrub_reap.service
+  28ms plymouth-start.service
+  27ms wpa_supplicant.service
+  25ms plymouth-quit-wait.service
+  24ms plymouth-quit.service
+  19ms dev-hugepages.mount
+  19ms dev-mqueue.mount
+  18ms systemd-tmpfiles-setup-dev-early.service
+  18ms run-lock.mount
+  18ms sys-kernel-debug.mount
+  18ms sys-kernel-tracing.mount
+  17ms tmp.mount
+  15ms proc-sys-fs-binfmt_misc.mount
+  10ms systemd-sysctl.service
+  10ms systemd-udev-load-credentials.service
+   9ms kmod-static-nodes.service
+   8ms modprobe@drm.service
+   7ms modprobe@fuse.service
+   6ms ifupdown-pre.service
+   6ms alsa-restore.service
+   5ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 269504 / 277659 (97,1%)
+ Active / Total Slabs (% used)      : 7099 / 7099 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 57569,49K / 58987,87K (97,6%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41220  41220 100%    0,13K   1374       30      5496K kernfs_node_cache      
+ 23163  23028  99%    0,19K   1103       21      4412K dentry                 
+ 15318  15318 100%    0,09K    333       46      1332K lsm_inode_cache        
+ 12800  12800 100%    0,02K     50      256       200K kmalloc-16             
+ 10752  10745  99%    0,01K     21      512        84K kmalloc-8              
+  9600   9600 100%    0,62K    384       25      6144K inode_cache            
+  8896   8842  99%    0,06K    139       64       556K kmalloc-64             
+  8400   8342  99%    0,07K    150       56       600K vmap_area              
+  8190   6729  82%    0,09K    195       42       780K kmalloc-96             
+  8058   6606  81%    0,04K     79      102       316K vma_lock               
+  7680   7638  99%    0,03K     60      128       240K kmalloc-32             
+  7215   7215 100%    0,10K    185       39       740K buffer_head            
+  6144   6144 100%    0,01K     12      512        48K memdup_user-8          
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307124      542056    15857796        1344      158104    15765068
+Swap:              0           0           0
+__________
+окт 17 20:13:22 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:13:22 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:13:22 debian systemd-udevd[468]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:13:22 debian systemd-udevd[468]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:13:22 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.537s (firmware) + 12.540s (loader) + 10.096s (kernel) + 7.167s (userspace) = 42.341s 
+graphical.target reached after 7.167s in userspace.
+__________
+5.140s NetworkManager-wait-online.service
+ 341ms NetworkManager.service
+ 254ms dev-nvme0n1p3.device
+ 142ms systemd-udev-trigger.service
+ 125ms accounts-daemon.service
+ 108ms apparmor.service
+ 101ms avahi-daemon.service
+  98ms systemd-modules-load.service
+  94ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  94ms systemd-udevd.service
+  93ms udisks2.service
+  88ms networking.service
+  87ms systemd-journal-flush.service
+  86ms boot-efi.mount
+  80ms ModemManager.service
+  67ms systemd-binfmt.service
+  65ms systemd-journald.service
+  64ms polkit.service
+  58ms plymouth-read-write.service
+  56ms systemd-sysctl.service
+  55ms modprobe@configfs.service
+  55ms modprobe@efi_pstore.service
+  55ms cups.service
+  54ms NetworkManager-dispatcher.service
+  50ms console-setup.service
+  50ms keyboard-setup.service
+  49ms wtmpdb-update-boot.service
+  44ms dbus.service
+  43ms switcheroo-control.service
+  38ms systemd-logind.service
+  38ms systemd-user-sessions.service
+  37ms systemd-remount-fs.service
+  31ms plymouth-start.service
+  29ms systemd-timesyncd.service
+  28ms systemd-hostnamed.service
+  27ms grub-common.service
+  27ms e2scrub_reap.service
+  25ms sys-kernel-config.mount
+  25ms plymouth-quit-wait.service
+  25ms wpa_supplicant.service
+  24ms plymouth-quit.service
+  24ms power-profiles-daemon.service
+  20ms dev-hugepages.mount
+  20ms dev-mqueue.mount
+  19ms systemd-tmpfiles-setup.service
+  19ms run-lock.mount
+  19ms sys-kernel-debug.mount
+  18ms sys-kernel-tracing.mount
+  18ms systemd-tmpfiles-setup-dev-early.service
+  17ms tmp.mount
+  16ms proc-sys-fs-binfmt_misc.mount
+  10ms kmod-static-nodes.service
+  10ms systemd-udev-load-credentials.service
+   9ms systemd-random-seed.service
+   9ms systemd-tmpfiles-setup-dev.service
+   8ms modprobe@drm.service
+   7ms modprobe@fuse.service
+   7ms ifupdown-pre.service
+   5ms alsa-restore.service
+   4ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 269110 / 277483 (97,0%)
+ Active / Total Slabs (% used)      : 7135 / 7135 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 57961,38K / 59490,42K (97,4%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41070  41070 100%    0,13K   1369       30      5476K kernfs_node_cache      
+ 23205  22824  98%    0,19K   1105       21      4420K dentry                 
+ 15318  15318 100%    0,09K    333       46      1332K lsm_inode_cache        
+ 13056  12993  99%    0,02K     51      256       204K kmalloc-16             
+ 10240  10229  99%    0,01K     20      512        80K kmalloc-8              
+  9625   9625 100%    0,62K    385       25      6160K inode_cache            
+  8832   8820  99%    0,06K    138       64       552K kmalloc-64             
+  8288   8288 100%    0,07K    148       56       592K vmap_area              
+  8064   7332  90%    0,09K    192       42       768K kmalloc-96             
+  7808   7783  99%    0,03K     61      128       244K kmalloc-32             
+  7650   6109  79%    0,04K     75      102       300K vma_lock               
+  7215   7215 100%    0,10K    185       39       740K buffer_head            
+  6325   5036  79%    0,17K    275       23      1100K vm_area_struct         
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307124      533640    15865860        1344      158828    15773484
+Swap:              0           0           0
+__________
+окт 17 20:14:08 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:14:08 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:14:08 debian systemd-udevd[447]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:14:08 debian systemd-udevd[447]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:14:08 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.543s (firmware) + 12.531s (loader) + 11.066s (kernel) + 7.004s (userspace) = 43.145s 
+graphical.target reached after 7.004s in userspace.
+__________
+4.928s NetworkManager-wait-online.service
+ 376ms NetworkManager.service
+ 269ms dev-nvme0n1p3.device
+ 113ms systemd-udev-trigger.service
+ 102ms systemd-journal-flush.service
+ 100ms boot-efi.mount
+  98ms systemd-modules-load.service
+  95ms udisks2.service
+  95ms apparmor.service
+  82ms systemd-udevd.service
+  79ms ModemManager.service
+  79ms accounts-daemon.service
+  71ms power-profiles-daemon.service
+  69ms polkit.service
+  68ms systemd-hostnamed.service
+  65ms systemd-journald.service
+  61ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  58ms cups.service
+  54ms NetworkManager-dispatcher.service
+  53ms systemd-binfmt.service
+  52ms modprobe@configfs.service
+  52ms modprobe@efi_pstore.service
+  51ms keyboard-setup.service
+  51ms avahi-daemon.service
+  50ms wtmpdb-update-boot.service
+  46ms dbus.service
+  45ms plymouth-read-write.service
+  43ms switcheroo-control.service
+  42ms systemd-user-sessions.service
+  38ms sys-kernel-config.mount
+  38ms systemd-remount-fs.service
+  37ms console-setup.service
+  37ms systemd-logind.service
+  37ms networking.service
+  30ms systemd-timesyncd.service
+  29ms plymouth-start.service
+  29ms e2scrub_reap.service
+  29ms grub-common.service
+  28ms wpa_supplicant.service
+  24ms plymouth-quit-wait.service
+  24ms plymouth-quit.service
+  22ms systemd-tmpfiles-setup.service
+  18ms dev-hugepages.mount
+  18ms dev-mqueue.mount
+  18ms systemd-tmpfiles-setup-dev-early.service
+  18ms run-lock.mount
+  17ms sys-kernel-debug.mount
+  17ms sys-kernel-tracing.mount
+  16ms tmp.mount
+  15ms proc-sys-fs-binfmt_misc.mount
+  10ms systemd-udev-load-credentials.service
+  10ms systemd-sysctl.service
+   9ms systemd-tmpfiles-setup-dev.service
+   9ms kmod-static-nodes.service
+   8ms systemd-random-seed.service
+   8ms modprobe@drm.service
+   7ms modprobe@fuse.service
+   6ms ifupdown-pre.service
+   5ms alsa-restore.service
+   5ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 270154 / 277377 (97,4%)
+ Active / Total Slabs (% used)      : 7136 / 7136 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 58213,19K / 59611,39K (97,7%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41160  41160 100%    0,13K   1372       30      5488K kernfs_node_cache      
+ 23205  22982  99%    0,19K   1105       21      4420K dentry                 
+ 15318  15318 100%    0,09K    333       46      1332K lsm_inode_cache        
+ 12800  12750  99%    0,02K     50      256       200K kmalloc-16             
+ 10240  10223  99%    0,01K     20      512        80K kmalloc-8              
+  9625   9625 100%    0,62K    385       25      6160K inode_cache            
+  8768   8756  99%    0,06K    137       64       548K kmalloc-64             
+  8344   8344 100%    0,07K    149       56       596K vmap_area              
+  7956   6252  78%    0,04K     78      102       312K vma_lock               
+  7680   7667  99%    0,03K     60      128       240K kmalloc-32             
+  7644   7025  91%    0,09K    182       42       728K kmalloc-96             
+  7254   7254 100%    0,10K    186       39       744K buffer_head            
+  6144   6144 100%    0,01K     12      512        48K memdup_user-8          
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307108      531824    15867276        1344      159952    15775284
+Swap:              0           0           0
+__________
+окт 17 20:16:04 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:16:04 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:16:04 debian systemd-udevd[448]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:16:04 debian systemd-udevd[448]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:16:04 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.530s (firmware) + 12.548s (loader) + 10.090s (kernel) + 6.807s (userspace) = 41.976s 
+graphical.target reached after 6.807s in userspace.
+__________
+4.753s NetworkManager-wait-online.service
+ 336ms NetworkManager.service
+ 245ms dev-nvme0n1p3.device
+ 114ms accounts-daemon.service
+ 112ms systemd-udev-trigger.service
+ 104ms boot-efi.mount
+  99ms apparmor.service
+  98ms systemd-modules-load.service
+  97ms udisks2.service
+  90ms avahi-daemon.service
+  90ms systemd-journal-flush.service
+  79ms ModemManager.service
+  76ms networking.service
+  71ms systemd-udevd.service
+  65ms polkit.service
+  65ms systemd-journald.service
+  58ms NetworkManager-dispatcher.service
+  57ms systemd-binfmt.service
+  55ms power-profiles-daemon.service
+  51ms cups.service
+  51ms wtmpdb-update-boot.service
+  50ms systemd-remount-fs.service
+  49ms plymouth-read-write.service
+  47ms keyboard-setup.service
+  45ms dbus.service
+  44ms switcheroo-control.service
+  42ms sys-kernel-config.mount
+  41ms console-setup.service
+  40ms modprobe@configfs.service
+  40ms modprobe@efi_pstore.service
+  37ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  36ms systemd-logind.service
+  34ms systemd-user-sessions.service
+  31ms plymouth-start.service
+  29ms systemd-timesyncd.service
+  29ms systemd-hostnamed.service
+  28ms e2scrub_reap.service
+  26ms wpa_supplicant.service
+  26ms grub-common.service
+  25ms plymouth-quit-wait.service
+  24ms plymouth-quit.service
+  22ms systemd-tmpfiles-setup.service
+  20ms dev-hugepages.mount
+  20ms dev-mqueue.mount
+  19ms run-lock.mount
+  19ms sys-kernel-debug.mount
+  19ms systemd-tmpfiles-setup-dev-early.service
+  19ms sys-kernel-tracing.mount
+  18ms tmp.mount
+  14ms proc-sys-fs-binfmt_misc.mount
+  11ms systemd-sysctl.service
+  10ms systemd-udev-load-credentials.service
+   9ms kmod-static-nodes.service
+   8ms modprobe@drm.service
+   8ms systemd-tmpfiles-setup-dev.service
+   7ms systemd-random-seed.service
+   7ms modprobe@fuse.service
+   5ms ifupdown-pre.service
+   5ms alsa-restore.service
+   5ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 270035 / 278801 (96,9%)
+ Active / Total Slabs (% used)      : 7146 / 7146 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 58077,22K / 59599,05K (97,4%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41130  41130 100%    0,13K   1371       30      5484K kernfs_node_cache      
+ 22869  22577  98%    0,19K   1089       21      4356K dentry                 
+ 15318  15318 100%    0,09K    333       46      1332K lsm_inode_cache        
+ 12800  12757  99%    0,02K     50      256       200K kmalloc-16             
+ 10752  10751  99%    0,01K     21      512        84K kmalloc-8              
+  9625   9625 100%    0,62K    385       25      6160K inode_cache            
+  8768   8736  99%    0,06K    137       64       548K kmalloc-64             
+  8344   8344 100%    0,07K    149       56       596K vmap_area              
+  8274   6997  84%    0,09K    197       42       788K kmalloc-96             
+  8160   6426  78%    0,04K     80      102       320K vma_lock               
+  7680   7600  98%    0,03K     60      128       240K kmalloc-32             
+  7332   7332 100%    0,10K    188       39       752K buffer_head            
+  6144   6144 100%    0,01K     12      512        48K memdup_user-8          
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307124      532288    15866500        1344      160236    15774836
+Swap:              0           0           0
+__________
+окт 17 20:16:50 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:16:50 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:16:50 debian systemd-udevd[447]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:16:50 debian systemd-udevd[447]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:16:50 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.538s (firmware) + 12.537s (loader) + 11.036s (kernel) + 6.732s (userspace) = 42.845s 
+graphical.target reached after 6.732s in userspace.
+__________
+4.703s NetworkManager-wait-online.service
+ 347ms NetworkManager.service
+ 269ms dev-nvme0n1p3.device
+ 111ms systemd-udev-trigger.service
+ 106ms accounts-daemon.service
+  99ms boot-efi.mount
+  94ms udisks2.service
+  94ms systemd-modules-load.service
+  92ms systemd-journal-flush.service
+  83ms systemd-journald.service
+  80ms avahi-daemon.service
+  79ms ModemManager.service
+  70ms systemd-udevd.service
+  66ms networking.service
+  65ms systemd-timesyncd.service
+  65ms polkit.service
+  63ms apparmor.service
+  59ms power-profiles-daemon.service
+  50ms cups.service
+  49ms modprobe@configfs.service
+  48ms modprobe@efi_pstore.service
+  48ms keyboard-setup.service
+  46ms systemd-random-seed.service
+  46ms systemd-tmpfiles-setup-dev.service
+  46ms wtmpdb-update-boot.service
+  43ms dbus.service
+  41ms switcheroo-control.service
+  38ms systemd-logind.service
+  37ms sys-kernel-config.mount
+  37ms systemd-remount-fs.service
+  36ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  35ms plymouth-start.service
+  34ms NetworkManager-dispatcher.service
+  33ms systemd-user-sessions.service
+  29ms systemd-hostnamed.service
+  28ms grub-common.service
+  27ms e2scrub_reap.service
+  26ms wpa_supplicant.service
+  25ms plymouth-quit-wait.service
+  24ms plymouth-quit.service
+  24ms systemd-binfmt.service
+  21ms systemd-tmpfiles-setup.service
+  19ms dev-hugepages.mount
+  18ms dev-mqueue.mount
+  18ms run-lock.mount
+  18ms systemd-tmpfiles-setup-dev-early.service
+  17ms sys-kernel-debug.mount
+  17ms sys-kernel-tracing.mount
+  17ms proc-sys-fs-binfmt_misc.mount
+  17ms tmp.mount
+  14ms plymouth-read-write.service
+  11ms systemd-sysctl.service
+  10ms systemd-udev-load-credentials.service
+   9ms kmod-static-nodes.service
+   8ms modprobe@drm.service
+   7ms ifupdown-pre.service
+   7ms modprobe@fuse.service
+   5ms alsa-restore.service
+   5ms console-setup.service
+   4ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 270717 / 278314 (97,3%)
+ Active / Total Slabs (% used)      : 7161 / 7161 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 58161,63K / 59658,88K (97,5%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41040  41040 100%    0,13K   1368       30      5472K kernfs_node_cache      
+ 23478  23080  98%    0,19K   1118       21      4472K dentry                 
+ 15364  15364 100%    0,09K    334       46      1336K lsm_inode_cache        
+ 13056  13056 100%    0,02K     51      256       204K kmalloc-16             
+ 10240  10226  99%    0,01K     20      512        80K kmalloc-8              
+  9550   9550 100%    0,62K    382       25      6112K inode_cache            
+  8960   8940  99%    0,06K    140       64       560K kmalloc-64             
+  8400   8390  99%    0,07K    150       56       600K vmap_area              
+  8022   7107  88%    0,09K    191       42       764K kmalloc-96             
+  7808   7808 100%    0,03K     61      128       244K kmalloc-32             
+  7446   6080  81%    0,04K     73      102       292K vma_lock               
+  7332   7332 100%    0,10K    188       39       752K buffer_head            
+  6144   6144 100%    0,01K     12      512        48K memdup_user-8          
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307100      524732    15873664        1344      161228    15782368
+Swap:              0           0           0
+__________
+окт 17 20:17:37 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:17:37 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:17:37 debian systemd-udevd[470]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:17:37 debian systemd-udevd[470]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:17:37 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.547s (firmware) + 12.552s (loader) + 11.042s (kernel) + 6.934s (userspace) = 43.077s 
+graphical.target reached after 6.934s in userspace.
+__________
+4.920s NetworkManager-wait-online.service
+ 332ms dev-nvme0n1p3.device
+ 317ms NetworkManager.service
+ 136ms systemd-journal-flush.service
+ 119ms systemd-journald.service
+ 117ms systemd-modules-load.service
+ 117ms systemd-udev-trigger.service
+ 105ms accounts-daemon.service
+  98ms systemd-timesyncd.service
+  96ms boot-efi.mount
+  95ms udisks2.service
+  94ms apparmor.service
+  85ms plymouth-start.service
+  78ms ModemManager.service
+  77ms avahi-daemon.service
+  75ms systemd-udevd.service
+  74ms systemd-tmpfiles-setup-dev.service
+  74ms systemd-random-seed.service
+  67ms polkit.service
+  63ms networking.service
+  53ms systemd-binfmt.service
+  52ms cups.service
+  50ms NetworkManager-dispatcher.service
+  49ms wtmpdb-update-boot.service
+  46ms power-profiles-daemon.service
+  46ms keyboard-setup.service
+  46ms systemd-remount-fs.service
+  45ms plymouth-read-write.service
+  45ms dbus.service
+  42ms switcheroo-control.service
+  39ms systemd-logind.service
+  37ms console-setup.service
+  36ms modprobe@configfs.service
+  36ms modprobe@efi_pstore.service
+  34ms systemd-user-sessions.service
+  34ms sys-kernel-config.mount
+  33ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  30ms grub-common.service
+  28ms systemd-hostnamed.service
+  27ms e2scrub_reap.service
+  26ms wpa_supplicant.service
+  25ms plymouth-quit-wait.service
+  24ms plymouth-quit.service
+  22ms systemd-tmpfiles-setup.service
+  21ms systemd-sysctl.service
+  19ms dev-hugepages.mount
+  19ms dev-mqueue.mount
+  19ms systemd-tmpfiles-setup-dev-early.service
+  18ms run-lock.mount
+  18ms sys-kernel-debug.mount
+  17ms sys-kernel-tracing.mount
+  16ms tmp.mount
+  15ms proc-sys-fs-binfmt_misc.mount
+  10ms systemd-udev-load-credentials.service
+   8ms kmod-static-nodes.service
+   7ms modprobe@drm.service
+   7ms modprobe@fuse.service
+   6ms ifupdown-pre.service
+   5ms alsa-restore.service
+   4ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 270485 / 277469 (97,5%)
+ Active / Total Slabs (% used)      : 7127 / 7127 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 58198,32K / 59492,34K (97,8%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41070  41070 100%    0,13K   1369       30      5476K kernfs_node_cache      
+ 23331  22959  98%    0,19K   1111       21      4444K dentry                 
+ 15364  15364 100%    0,09K    334       46      1336K lsm_inode_cache        
+ 12544  12540  99%    0,02K     49      256       196K kmalloc-16             
+ 10752  10752 100%    0,01K     21      512        84K kmalloc-8              
+  9600   9600 100%    0,62K    384       25      6144K inode_cache            
+  8768   8768 100%    0,06K    137       64       548K kmalloc-64             
+  8456   8369  98%    0,07K    151       56       604K vmap_area              
+  7938   7031  88%    0,09K    189       42       756K kmalloc-96             
+  7680   7678  99%    0,03K     60      128       240K kmalloc-32             
+  7410   7410 100%    0,10K    190       39       760K buffer_head            
+  7344   5927  80%    0,04K     72      102       288K vma_lock               
+  6144   6144 100%    0,01K     12      512        48K memdup_user-8          
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307112      536980    15860852        1344      162428    15770132
+Swap:              0           0           0
+__________
+окт 17 20:18:24 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:18:24 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:18:24 debian systemd-udevd[475]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:18:24 debian systemd-udevd[475]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:18:24 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.539s (firmware) + 13.835s (loader) + 10.039s (kernel) + 6.815s (userspace) = 43.229s 
+graphical.target reached after 6.814s in userspace.
+__________
+4.752s NetworkManager-wait-online.service
+ 333ms NetworkManager.service
+ 253ms dev-nvme0n1p3.device
+ 115ms systemd-udev-trigger.service
+ 114ms systemd-journal-flush.service
+ 108ms accounts-daemon.service
+ 107ms boot-efi.mount
+ 104ms apparmor.service
+  98ms systemd-modules-load.service
+  98ms udisks2.service
+  84ms avahi-daemon.service
+  80ms ModemManager.service
+  75ms systemd-udevd.service
+  69ms networking.service
+  65ms systemd-journald.service
+  64ms polkit.service
+  58ms systemd-binfmt.service
+  55ms power-profiles-daemon.service
+  53ms systemd-tmpfiles-setup.service
+  49ms plymouth-read-write.service
+  48ms wtmpdb-update-boot.service
+  48ms keyboard-setup.service
+  46ms sys-kernel-config.mount
+  46ms systemd-remount-fs.service
+  45ms dbus.service
+  43ms cups.service
+  41ms switcheroo-control.service
+  41ms console-setup.service
+  37ms systemd-logind.service
+  36ms systemd-timesyncd.service
+  36ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  33ms plymouth-start.service
+  29ms e2scrub_reap.service
+  29ms grub-common.service
+  28ms systemd-hostnamed.service
+  26ms wpa_supplicant.service
+  26ms systemd-user-sessions.service
+  25ms plymouth-quit-wait.service
+  24ms plymouth-quit.service
+  23ms modprobe@configfs.service
+  23ms modprobe@efi_pstore.service
+  20ms dev-hugepages.mount
+  20ms dev-mqueue.mount
+  19ms run-lock.mount
+  19ms sys-kernel-debug.mount
+  19ms sys-kernel-tracing.mount
+  18ms tmp.mount
+  17ms systemd-tmpfiles-setup-dev-early.service
+  16ms proc-sys-fs-binfmt_misc.mount
+  12ms systemd-sysctl.service
+  10ms NetworkManager-dispatcher.service
+  10ms systemd-udev-load-credentials.service
+   9ms kmod-static-nodes.service
+   8ms modprobe@drm.service
+   8ms systemd-tmpfiles-setup-dev.service
+   7ms systemd-random-seed.service
+   7ms modprobe@fuse.service
+   6ms ifupdown-pre.service
+   5ms alsa-restore.service
+   5ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 270461 / 280107 (96,6%)
+ Active / Total Slabs (% used)      : 7184 / 7184 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 57864,88K / 59445,65K (97,3%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41040  41040 100%    0,13K   1368       30      5472K kernfs_node_cache      
+ 23457  23377  99%    0,19K   1117       21      4468K dentry                 
+ 15410  15410 100%    0,09K    335       46      1340K lsm_inode_cache        
+ 13056  13038  99%    0,02K     51      256       204K kmalloc-16             
+ 10240  10240 100%    0,01K     20      512        80K kmalloc-8              
+  9625   9625 100%    0,62K    385       25      6160K inode_cache            
+  8832   8832 100%    0,06K    138       64       552K kmalloc-64             
+  8568   8506  99%    0,07K    153       56       612K vmap_area              
+  8466   5819  68%    0,04K     83      102       332K vma_lock               
+  8442   7019  83%    0,09K    201       42       804K kmalloc-96             
+  7936   7887  99%    0,03K     62      128       248K kmalloc-32             
+  7410   7410 100%    0,10K    190       39       760K buffer_head            
+  6302   5084  80%    0,17K    274       23      1096K vm_area_struct         
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307108      547756    15850060        1344      162572    15759352
+Swap:              0           0           0
+__________
+окт 17 20:19:11 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:19:11 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:19:11 debian systemd-udevd[447]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:19:11 debian systemd-udevd[447]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:19:11 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.528s (firmware) + 12.515s (loader) + 10.108s (kernel) + 7.017s (userspace) = 42.170s 
+graphical.target reached after 7.017s in userspace.
+__________
+4.932s NetworkManager-wait-online.service
+ 375ms NetworkManager.service
+ 250ms dev-nvme0n1p3.device
+ 113ms systemd-udev-trigger.service
+ 111ms apparmor.service
+ 108ms boot-efi.mount
+ 104ms systemd-journal-flush.service
+  98ms systemd-modules-load.service
+  93ms udisks2.service
+  79ms ModemManager.service
+  78ms systemd-udevd.service
+  77ms accounts-daemon.service
+  70ms systemd-binfmt.service
+  68ms polkit.service
+  67ms power-profiles-daemon.service
+  65ms systemd-tmpfiles-setup.service
+  63ms systemd-hostnamed.service
+  63ms systemd-journald.service
+  62ms plymouth-read-write.service
+  54ms NetworkManager-dispatcher.service
+  54ms console-setup.service
+  51ms keyboard-setup.service
+  49ms wtmpdb-update-boot.service
+  49ms avahi-daemon.service
+  46ms sys-kernel-config.mount
+  46ms cups.service
+  45ms modprobe@efi_pstore.service
+  45ms modprobe@configfs.service
+  43ms dbus.service
+  42ms switcheroo-control.service
+  42ms systemd-remount-fs.service
+  38ms systemd-logind.service
+  35ms networking.service
+  35ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  32ms e2scrub_reap.service
+  30ms systemd-timesyncd.service
+  29ms grub-common.service
+  29ms plymouth-start.service
+  29ms systemd-user-sessions.service
+  27ms wpa_supplicant.service
+  24ms plymouth-quit-wait.service
+  24ms plymouth-quit.service
+  19ms dev-hugepages.mount
+  18ms dev-mqueue.mount
+  18ms systemd-tmpfiles-setup-dev-early.service
+  18ms run-lock.mount
+  18ms sys-kernel-debug.mount
+  17ms sys-kernel-tracing.mount
+  17ms tmp.mount
+  16ms proc-sys-fs-binfmt_misc.mount
+  11ms systemd-sysctl.service
+  10ms systemd-udev-load-credentials.service
+   9ms kmod-static-nodes.service
+   8ms systemd-tmpfiles-setup-dev.service
+   8ms modprobe@drm.service
+   7ms modprobe@fuse.service
+   7ms systemd-random-seed.service
+   6ms ifupdown-pre.service
+   6ms alsa-restore.service
+   5ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 269242 / 278980 (96,5%)
+ Active / Total Slabs (% used)      : 7133 / 7133 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 57893,73K / 59344,34K (97,6%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41160  41160 100%    0,13K   1372       30      5488K kernfs_node_cache      
+ 22953  22953 100%    0,19K   1093       21      4372K dentry                 
+ 15410  15410 100%    0,09K    335       46      1340K lsm_inode_cache        
+ 12800  12754  99%    0,02K     50      256       200K kmalloc-16             
+ 10752  10752 100%    0,01K     21      512        84K kmalloc-8              
+  9600   9600 100%    0,62K    384       25      6144K inode_cache            
+  8976   6173  68%    0,04K     88      102       352K vma_lock               
+  8832   8832 100%    0,06K    138       64       552K kmalloc-64             
+  8400   8276  98%    0,07K    150       56       600K vmap_area              
+  7728   6679  86%    0,09K    184       42       736K kmalloc-96             
+  7680   7621  99%    0,03K     60      128       240K kmalloc-32             
+  7371   7371 100%    0,10K    189       39       756K buffer_head            
+  6187   5159  83%    0,17K    269       23      1076K vm_area_struct         
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307120      568400    15829068        1344      163032    15738720
+Swap:              0           0           0
+__________
+окт 17 20:19:58 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:19:58 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:19:58 debian systemd-udevd[449]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:19:58 debian systemd-udevd[449]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:19:58 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.532s (firmware) + 12.542s (loader) + 10.108s (kernel) + 6.837s (userspace) = 42.020s 
+graphical.target reached after 6.837s in userspace.
+__________
+4.803s NetworkManager-wait-online.service
+ 376ms NetworkManager.service
+ 225ms dev-nvme0n1p3.device
+ 114ms systemd-journal-flush.service
+ 114ms systemd-udev-trigger.service
+  95ms udisks2.service
+  95ms systemd-modules-load.service
+  92ms boot-efi.mount
+  86ms apparmor.service
+  79ms ModemManager.service
+  75ms accounts-daemon.service
+  75ms systemd-udevd.service
+  65ms polkit.service
+  65ms systemd-journald.service
+  61ms systemd-hostnamed.service
+  51ms power-profiles-daemon.service
+  51ms modprobe@configfs.service
+  51ms modprobe@efi_pstore.service
+  51ms avahi-daemon.service
+  50ms wtmpdb-update-boot.service
+  47ms keyboard-setup.service
+  47ms cups.service
+  45ms dbus.service
+  44ms systemd-binfmt.service
+  43ms switcheroo-control.service
+  41ms systemd-tmpfiles-setup.service
+  39ms systemd-logind.service
+  39ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  38ms NetworkManager-dispatcher.service
+  37ms plymouth-read-write.service
+  35ms networking.service
+  33ms plymouth-start.service
+  30ms sys-kernel-config.mount
+  30ms systemd-remount-fs.service
+  30ms grub-common.service
+  30ms e2scrub_reap.service
+  29ms systemd-user-sessions.service
+  29ms console-setup.service
+  29ms systemd-timesyncd.service
+  25ms plymouth-quit-wait.service
+  24ms wpa_supplicant.service
+  24ms plymouth-quit.service
+  19ms dev-hugepages.mount
+  18ms dev-mqueue.mount
+  18ms run-lock.mount
+  17ms sys-kernel-debug.mount
+  17ms sys-kernel-tracing.mount
+  17ms systemd-tmpfiles-setup-dev-early.service
+  16ms tmp.mount
+  15ms proc-sys-fs-binfmt_misc.mount
+  10ms systemd-sysctl.service
+  10ms systemd-udev-load-credentials.service
+   9ms kmod-static-nodes.service
+   8ms modprobe@drm.service
+   8ms systemd-tmpfiles-setup-dev.service
+   8ms ifupdown-pre.service
+   8ms systemd-random-seed.service
+   7ms modprobe@fuse.service
+   6ms alsa-restore.service
+   4ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 269609 / 278505 (96,8%)
+ Active / Total Slabs (% used)      : 7130 / 7130 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 57928,84K / 59480,15K (97,4%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41160  41160 100%    0,13K   1372       30      5488K kernfs_node_cache      
+ 23079  22727  98%    0,19K   1099       21      4396K dentry                 
+ 15410  15410 100%    0,09K    335       46      1340K lsm_inode_cache        
+ 12800  12752  99%    0,02K     50      256       200K kmalloc-16             
+ 11264  11253  99%    0,01K     22      512        88K kmalloc-8              
+  9650   9650 100%    0,62K    386       25      6176K inode_cache            
+  8832   8792  99%    0,06K    138       64       552K kmalloc-64             
+  8456   8390  99%    0,07K    151       56       604K vmap_area              
+  7980   6662  83%    0,09K    190       42       760K kmalloc-96             
+  7936   7902  99%    0,03K     62      128       248K kmalloc-32             
+  7650   5957  77%    0,04K     75      102       300K vma_lock               
+  7371   7371 100%    0,10K    189       39       756K buffer_head            
+  6144   6144 100%    0,01K     12      512        48K memdup_user-8          
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307124      560572    15836372        1344      163924    15746552
+Swap:              0           0           0
+__________
+окт 17 20:20:44 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:20:44 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:20:44 debian systemd-udevd[444]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:20:44 debian systemd-udevd[444]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:20:44 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
+Startup finished in 12.494s (firmware) + 12.516s (loader) + 10.123s (kernel) + 6.969s (userspace) = 42.104s 
+graphical.target reached after 6.969s in userspace.
+__________
+5.003s NetworkManager-wait-online.service
+ 311ms dev-nvme0n1p3.device
+ 301ms NetworkManager.service
+ 112ms systemd-udev-trigger.service
+ 108ms boot-efi.mount
+ 104ms systemd-journal-flush.service
+ 103ms systemd-fsck@dev-disk-by\x2duuid-1120\x2d5A23.service
+  98ms udisks2.service
+  94ms apparmor.service
+  92ms systemd-modules-load.service
+  91ms systemd-journald.service
+  79ms ModemManager.service
+  78ms accounts-daemon.service
+  73ms systemd-udevd.service
+  68ms polkit.service
+  68ms systemd-timesyncd.service
+  53ms systemd-binfmt.service
+  52ms cups.service
+  51ms avahi-daemon.service
+  50ms wtmpdb-update-boot.service
+  50ms systemd-random-seed.service
+  50ms systemd-tmpfiles-setup.service
+  49ms systemd-tmpfiles-setup-dev.service
+  48ms keyboard-setup.service
+  46ms sys-kernel-config.mount
+  45ms plymouth-read-write.service
+  44ms power-profiles-daemon.service
+  44ms dbus.service
+  43ms switcheroo-control.service
+  42ms systemd-remount-fs.service
+  40ms systemd-logind.service
+  37ms console-setup.service
+  35ms networking.service
+  34ms systemd-user-sessions.service
+  29ms plymouth-start.service
+  29ms e2scrub_reap.service
+  29ms systemd-hostnamed.service
+  26ms wpa_supplicant.service
+  26ms modprobe@configfs.service
+  25ms modprobe@efi_pstore.service
+  25ms grub-common.service
+  25ms plymouth-quit-wait.service
+  24ms plymouth-quit.service
+  18ms dev-hugepages.mount
+  18ms dev-mqueue.mount
+  18ms sys-kernel-tracing.mount
+  18ms systemd-tmpfiles-setup-dev-early.service
+  18ms run-lock.mount
+  17ms sys-kernel-debug.mount
+  16ms tmp.mount
+  16ms proc-sys-fs-binfmt_misc.mount
+  10ms NetworkManager-dispatcher.service
+  10ms systemd-sysctl.service
+  10ms systemd-udev-load-credentials.service
+   9ms kmod-static-nodes.service
+   8ms modprobe@drm.service
+   7ms ifupdown-pre.service
+   7ms modprobe@fuse.service
+   5ms alsa-restore.service
+   5ms sys-fs-fuse-connections.mount
+__________
+ Active / Total Objects (% used)    : 269587 / 277440 (97,2%)
+ Active / Total Slabs (% used)      : 7109 / 7109 (100,0%)
+ Active / Total Caches (% used)     : 132 / 196 (67,3%)
+ Active / Total Size (% used)       : 58091,51K / 59497,02K (97,6%)
+ Minimum / Average / Maximum Object : 0,01K / 0,21K / 8,00K
+
+  OBJS ACTIVE  USE OBJ SIZE  SLABS OBJ/SLAB CACHE SIZE NAME                   
+ 41310  41310 100%    0,13K   1377       30      5508K kernfs_node_cache      
+ 22302  22082  99%    0,19K   1062       21      4248K dentry                 
+ 15272  15272 100%    0,09K    332       46      1328K lsm_inode_cache        
+ 12800  12733  99%    0,02K     50      256       200K kmalloc-16             
+ 10240  10240 100%    0,01K     20      512        80K kmalloc-8              
+  9625   9625 100%    0,62K    385       25      6160K inode_cache            
+  8640   8614  99%    0,06K    135       64       540K kmalloc-64             
+  8456   8448  99%    0,07K    151       56       604K vmap_area              
+  7752   6219  80%    0,04K     76      102       304K vma_lock               
+  7686   6658  86%    0,09K    183       42       732K kmalloc-96             
+  7680   7677  99%    0,03K     60      128       240K kmalloc-32             
+  7371   7371 100%    0,10K    189       39       756K buffer_head            
+  6144   6144 100%    0,01K     12      512        48K memdup_user-8          
+__________
+               total        used        free      shared  buff/cache   available
+Mem:        16307124      525440    15871448        1344      163984    15781684
+Swap:              0           0           0
+__________
+окт 17 20:21:30 debian kernel: usbhid 1-3:1.2: couldn't find an input interrupt endpoint
+окт 17 20:21:30 debian systemd[1]: bpf-restrict-fs: Failed to load BPF object: No such process
+окт 17 20:21:30 debian systemd-udevd[472]: /usr/lib/udev/rules.d/90-alsa-restore.rules:18 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:21:30 debian systemd-udevd[472]: /usr/lib/udev/rules.d/90-alsa-restore.rules:22 GOTO="alsa_restore_std" has no matching label, ignoring.
+окт 17 20:21:30 debian kernel: snd_hda_intel 0000:08:00.0: Unknown capability 0
