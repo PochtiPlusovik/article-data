@@ -9,7 +9,7 @@ if [ $(uname -r) ==  '6.12.111-vanila' ]; then
 	sleep 1	
 	/usr/bin/systemd-analyze >> $LOG1 2>&1
 	echo "__________" >> $LOG1
-       	systemd-analyze blame >> $LOG1
+	systemd-analyze blame >> $LOG1
 	echo "__________" >> $LOG1
 	slabtop -o | head -n 20 >> $LOG1
 	echo "__________" >> $LOG1
