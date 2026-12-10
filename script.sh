@@ -29,7 +29,7 @@ else
 	journalctl -b -p 3 >> $LOG2
 fi
 read -r num < num.txt
-if [ $num -le 10 ]; then
+if [ $num -le 9 ]; then
 	((num++))
 	echo $num > num.txt
 	/usr/sbin/reboot
