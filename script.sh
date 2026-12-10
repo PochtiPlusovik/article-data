@@ -1,7 +1,7 @@
 #!/bin/bash
 
 LOG1=log-vanilla.txt
-LOG2=log-modprobed.txt
+LOG2=log-modprobed-db.txt
 while ! /usr/bin/systemd-analyze >/dev/null 2>&1; do
 	sleep 1
 done 
